@@ -1,32 +1,24 @@
+# Make Data Available in Azure Machine Learning
 
-# Azure Machine Learning – Workspace Exploration
+## Overview
+This project demonstrates how to make data available in Azure Machine Learning using
+datastores and data assets, based on the Microsoft Learn exercise:
+https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/03-Make-data-available.html
 
-This repository documents my hands-on work completing the Microsoft Learn exercise:
-**Explore the Azure Machine Learning workspace**.
+## Objectives
+- Create and use Azure ML datastores
+- Register data assets
+- Access data via URIs
+- Understand enterprise data access patterns
 
-## What this project is
-The goal of this lab was to become familiar with Azure Machine Learning as a platform,
-including how resources are organized and how data scientists interact with the workspace.
+## Architecture
+(Insert diagram or screenshot)
 
-## What I did
-- Created an Azure Machine Learning workspace
-- Explored Azure ML Studio in the browser
-- Reviewed core resources such as:
-  - Workspaces
-  - Compute
-  - Datastores
-  - Assets
-- Learned the different ways to interact with Azure ML (Studio, CLI, SDK)
+## Steps Performed
+1. Provisioned Azure Machine Learning workspace
+2. Created datastores connected to Azure Storage
+3. Registered data assets
+4. Validated access from Azure ML Studio
 
-## What I learned
-- How Azure ML acts as a central hub for machine learning projects
-- The purpose of key Azure ML components before training any models
-- When to use the Studio UI vs developer tools
-
-## Reference
-Official Microsoft Learn lab instructions:
-https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/02-Explore-Azure-Machine-Learning.html
-
-## About me
-I am building hands-on experience with Azure and machine learning through practical labs
-and self-guided learning.
+## Security Note
+All sensitive identifiers and credentials have been removed or masked.
